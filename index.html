@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Lab 4 Form</h2>
+
+    <form id="myForm">
+
+        <!-- Select Dropdown -->
+        <label for="courseSelect">Choose a course:</label>
+        <select id="courseSelect">
+            <option value="">-- Select One --</option>
+            <option value="web">Web Development</option>
+            <option value="java">Java Programming</option>
+            <option value="other">Other</option>
+        </select>
+
+        <br><br>
+
+        <!-- Hidden Checkbox -->
+        <div id="extraOption" style="display:none;">
+            <input type="checkbox" id="extraCheck">
+            <label for="extraCheck">I need additional support</label>
+        </div>
+
+        <br>
+
+        <!-- Text Input -->
+        <label for="nameInput">Type something and press Enter:</label>
+        <input type="text" id="nameInput">
+
+    </form>
+
+    <!-- Script must be above closing body tag -->
+    <script src="script.js"></script>
+</body>
+</html>
